@@ -1,5 +1,7 @@
 # Autumn crop-residue fires in the Nile Delta rice governorates, 2001-2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25340961.svg)](https://doi.org/10.5281/zenodo.25340961)
+
 Counts NASA FIRMS active-fire detections from 1 September to 30 November each year in six rice
 governorates (Kafr El Sheikh, Dakahlia, Sharqia, Beheira, Gharbia, Damietta), as an index of rice-straw burning.
 

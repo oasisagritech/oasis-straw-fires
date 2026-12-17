@@ -15,6 +15,9 @@ year  total  Kafr  Dakahlia  Al  Beheira  Gharbiyy  Damietta  Sep/Oct/Nov  night
 2023   2749       439      1012       762       205       133       198   1164/1451/134      9
 2024   1364       168       552       361       113        78        92   460/818/86     16
 2025    463        60       135       135        55        48        30   165/259/39     27
+2026    348        43       118        93        49        21        24   110/231/7     34   PROVISIONAL
+   2026 is provisional: SP ['2026-09-01', '2026-09-30'], NRT ['2026-10-01', '2026-11-02'] (238 of the kept detections), 28 season days in neither feed (2026-11-03 to 2026-11-30).
+   Sep+Oct only: 2026 341; 2018:517  2019:580  2020:986  2021:1004  2022:1110  2023:2615  2024:1278  2025:424
 
 == MODIS_SP: vegetation fires, 1 Sep-30 Nov, six rice governorates
 year  total  Kafr  Dakahlia  Al  Beheira  Gharbiyy  Damietta  Sep/Oct/Nov  night%
@@ -43,6 +46,9 @@ year  total  Kafr  Dakahlia  Al  Beheira  Gharbiyy  Damietta  Sep/Oct/Nov  night
 2023    328        52       126        81        30        18        21   121/195/12      2
 2024    133        12        56        41        13         7         4   49/74/10      5
 2025     37         3         7        23         4         0         0   7/26/4     27
+2026     49         6        10        14         8         8         3   15/29/5     18   PROVISIONAL
+   2026 is provisional: SP ['2026-09-01', '2026-10-31'], NRT ['2026-11-01', '2026-11-30'] (5 of the kept detections), 0 season days in neither feed.
+   Sep+Oct only: 2026 44; 2018:33  2019:57  2020:128  2021:114  2022:112  2023:316  2024:123  2025:33
 
 == Fires per 1,000 t of paddy rice (national production)
 VIIRS_SNPP_SP 2012:0.457  2013:0.763  2014:0.680  2015:0.585  2016:0.686  2017:0.495  2018:0.207  2019:0.149  2020:0.225  2021:0.263  2022:0.285  2023:0.441  2024:0.212

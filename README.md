@@ -1,13 +1,32 @@
-# Autumn crop-residue fires in the Nile Delta rice governorates, 2001-2025
+# Autumn crop-residue fires in the Nile Delta rice governorates, 2001-2026
 
 Counts NASA FIRMS active-fire detections from 1 September to 30 November each year in six rice
 governorates (Kafr El Sheikh, Dakahlia, Sharqia, Beheira, Gharbia, Damietta), as an index of rice-straw burning.
 
 - `fetch.py` downloads VIIRS S-NPP (375 m, 2012-2025) and MODIS (1 km, 2001-2025) standard-processing
   detections for the box 29.9-32.4 E, 30.3-31.65 N. Needs a free FIRMS map key in `.env` (`FIRMS_MAP_KEY=...`, not committed).
+- The latest season is fetched as **provisional** when FIRMS standard processing does not yet cover all of it:
+  SP up to its last day, near-real-time (NRT) after that, in `raw/provisional/` with `coverage.json`. Provisional
+  files are refetched on every run, so rerun `fetch.py` and `analyse.py` once SP covers 30 November.
 - `analyse.py` keeps vegetation fires (type 0), drops low-confidence detections (VIIRS "l", MODIS < 30),
   assigns each to a governorate (geoBoundaries ADM1, simplified), and normalises by national paddy production
   (FAOSTAT via Our World in Data). Output: `results.txt`, `results.json`.
+
+## 2026 season: provisional (checked 2026-12-17)
+
+| Sensor | Standard (SP) | Near-real-time (NRT) | Not covered | Vegetation fires, 1 Sep-30 Nov |
+| --- | --- | --- | --- | --- |
+| VIIRS S-NPP | 1-30 Sep | 1 Oct-2 Nov | 3-30 Nov (FIRMS has no S-NPP data after 2 Nov) | 348 (Sep 110, Oct 231, Nov 7) |
+| MODIS | 1 Sep-31 Oct | 1-30 Nov | none | 49 (Sep 15, Oct 29, Nov 5) |
+
+NRT files carry no fire-type column, so vegetation fires are approximated by dropping NRT detections next to places
+FIRMS flagged as static or other non-vegetation sources (type 1-3) in SP years since 2018. On SP 2024 and 2025 this
+proxy came within -4% to +9% of the true type-0 count. 238 of the 348 VIIRS detections and 5 of the 49 MODIS
+detections are NRT.
+
+Reading, with that caveat: 1 September to 31 October is fully covered by both sensors. VIIRS counted 341 fires then,
+below 2025 (424) and the lowest since the VIIRS record starts in 2012, even allowing for the proxy error. MODIS counted 44, the same low range as 2018, 2019 and 2025
+(33-57). No per-tonne figure for 2026 yet: national paddy production for 2026 is not published.
 
 Limits: detection counts are an index, not tonnes. Satellites pass about twice a day per sensor, so short or
 small fires are missed, and a shift to night burning changes what is seen. Detections also include other

@@ -1,0 +1,8 @@
+{
+  "title": "Autumn crop-residue fires in the Nile Delta rice governorates, 2001-2026",
+  "upload_type": "software",
+  "description": "<p>Counts NASA FIRMS active-fire detections (VIIRS S-NPP and MODIS) from 1 September to 30 November each year in six Nile Delta rice governorates (Kafr El Sheikh, Dakahlia, Sharqia, Beheira, Gharbia, Damietta) as an index of rice-straw burning, and normalises by national paddy production.</p><p>The 2026 season is provisional: part of it uses near-real-time data, and it will be rerun once standard processing covers 30 November 2026.</p><p>Code: MIT. Tables and figures: CC BY 4.0 (LICENSE-DATA). Data sources: NASA FIRMS, Copernicus Sentinel-2, geoBoundaries, FAOSTAT via Our World in Data.</p><p>Study page: https://oasisagritech.org/studies/nile-delta-straw-fires/</p>",
+  "creators": [{"name": "Haddad, Hicham", "affiliation": "Oasis Agritech", "orcid": "0009-0006-3958-1190"}],
+  "license": "MIT",
+  "keywords": ["rice straw", "crop residue burning", "active fire", "NASA FIRMS", "VIIRS", "MODIS", "Nile Delta", "Egypt"]
+}

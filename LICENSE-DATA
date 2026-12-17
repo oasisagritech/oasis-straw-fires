@@ -1,0 +1,16 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Unless otherwise noted, the tables (results.txt, results.json) and figures (*.png) created by Oasis Agritech in this
+repository are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Required upstream attributions:
+- NASA FIRMS: "We acknowledge the use of data and/or imagery from NASA's Fire Information for Resource Management
+  System (FIRMS) (https://earthdata.nasa.gov/firms), part of NASA's Earth Science Data and Information System
+  (ESDIS)." VIIRS S-NPP 375 m and MODIS Collection 6.1 active-fire detections, standard (SP) and near-real-time (NRT).
+- Copernicus Sentinel-2: "Contains modified Copernicus Sentinel data 2019-2025." Accessed via the Copernicus Data
+  Space Ecosystem (https://dataspace.copernicus.eu) under the Copernicus Sentinel Data Legal Notice.
+- geoBoundaries (https://www.geoboundaries.org): Runfola, D. et al. (2020). geoBoundaries: A global database of
+  political administrative boundaries. PLoS ONE 15(4): e0231866. CC BY 4.0.
+- FAOSTAT rice production, via Our World in Data (https://ourworldindata.org/grapher/rice-production), CC BY 4.0.

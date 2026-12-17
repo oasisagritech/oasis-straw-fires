@@ -57,3 +57,11 @@ dark post-harvest fields, most likely freshly ploughed clay. It is not accurate 
 labelled fields. Next step: label burned and unburned fields (field visits in the 2027 harvest, or 3 m
 PlanetScope images through Planet's research programme) and fit the thresholds to those labels.
 About 1,500 processing units used.
+
+## Licence and attribution
+
+Code: MIT (`LICENSE-CODE`). Tables and figures: CC BY 4.0 (`LICENSE-DATA`), which also lists the required
+attributions for NASA FIRMS, Copernicus Sentinel-2, geoBoundaries and FAOSTAT. Raw downloads (`raw/`) are not
+included; `fetch.py` rebuilds them with your own free FIRMS map key.
+
+Study page: https://oasisagritech.org/studies/nile-delta-straw-fires/

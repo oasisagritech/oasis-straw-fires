@@ -39,9 +39,9 @@ def static_places(src):
             if r["type"] in ("1", "2", "3"): s.add((round(float(r["latitude"]) / tol), round(float(r["longitude"]) / tol)))
     return lambda la, lo: any((round(la / tol) + i, round(lo / tol) + j) in s for i in (-1, 0, 1) for j in (-1, 0, 1))
 def keep(src, r, near=None):
-    if "type" in r:
-        if r["type"] not in ("0", ""): return False
-    elif near(float(r["latitude"]), float(r["longitude"])): return False
+    if r.get("type"):  # standard processing: FIRMS says what kind of heat source it is
+        if r["type"] != "0": return False
+    elif near(float(r["latitude"]), float(r["longitude"])): return False  # no or empty type: proxy
     c = r["confidence"]
     return c in ("n", "h") if src.startswith("VIIRS") else int(c) >= 30
 out = {}

@@ -13,6 +13,7 @@ governorates (Kafr El Sheikh, Dakahlia, Sharqia, Beheira, Gharbia, Damietta), as
 - `analyse.py` keeps vegetation fires (type 0), drops low-confidence detections (VIIRS "l", MODIS < 30),
   assigns each to a governorate (geoBoundaries ADM1, simplified), and normalises by national paddy production
   (FAOSTAT via Our World in Data). Output: `results.txt`, `results.json`.
+- `check_results.py` checks `results.json` offline (governorate names, and per-governorate and per-month counts adding up to each total). CI runs it on every push.
 
 ## 2026 season: provisional (checked 2026-12-17)
 

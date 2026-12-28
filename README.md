@@ -61,6 +61,16 @@ labelled fields. Next step: label burned and unburned fields (field visits in th
 PlanetScope images through Planet's research programme) and fit the thresholds to those labels.
 About 1,500 processing units used.
 
+## Purpose, data and safeguards
+
+**Why it exists.** Burning rice straw in the open is a known source of the autumn air-pollution episodes over Cairo and the Delta. A long, repeatable count of satellite fire detections lets anyone check whether burning is falling year by year. The study is aimed at UN Sustainable Development Goal targets 3.9 (deaths and illness from air pollution), 11.6 (air quality in cities), 13.3 (awareness of climate change) and 2.4 (sustainable farming practice).
+
+**No personal data.** The study uses only public satellite fire detections, administrative boundaries and national crop statistics. It collects, stores and publishes no information about any person or farm.
+
+**Open formats and independence.** Everything runs in Python with open libraries. Inputs are open data: NASA FIRMS (needs a free map key), geoBoundaries, FAOSTAT via Our World in Data, and, for the optional burned-field test, Copernicus Sentinel-2 through a free Copernicus Data Space account. Results are written to plain text (`results.txt`) and JSON (`results.json`).
+
+**How to read the results.** A satellite fire detection is a hot spot in a 375 m or 1 km pixel at the time of an overpass, not a counted field. Clouds, overpass times and sensor changes affect the counts, as explained above. The numbers are an index for comparing years, not a measure of tonnes burned or of anyone's actions.
+
 ## Use of AI
 
 Much of this repository (code, designs and documentation) was produced with generative AI tools, including Anthropic's Claude, OpenAI Codex and Google Gemini, under the direction of the author. Check anything here before you rely on it. See [AI-USE.md](.github/AI-USE.md) and [how generative AI was used](https://oasisagritech.org/pricing/#ai).

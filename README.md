@@ -61,6 +61,26 @@ labelled fields. Next step: label burned and unburned fields (field visits in th
 PlanetScope images through Planet's research programme) and fit the thresholds to those labels.
 About 1,500 processing units used.
 
+## Data dictionary
+
+`results.json` holds one object per sensor, `VIIRS_SNPP_SP` (2012 onward) and `MODIS_SP` (2001 onward). Under each,
+one object per season, keyed by year (`"2013"`). Each season covers 1 September to 30 November and counts kept
+vegetation-fire detections (type 0, low confidence dropped) inside the six governorates.
+
+| Field | Type | Meaning |
+| --- | --- | --- |
+| `by_gov` | object | Detections per governorate, keyed by the geoBoundaries ADM1 name (for example `Kafr el-Sheikh Governorate`). |
+| `total` | integer | All detections in the six governorates; equals the sum of `by_gov` and of `by_month`. |
+| `by_month` | object | Detections per month, keys `09`, `10`, `11`. |
+| `night` | integer | Detections from night overpasses (FIRMS `daynight` = N). |
+| `provisional` | boolean | Present and `true` only for a season that standard processing does not yet fully cover. |
+| `sp_days`, `nrt_days` | [first, last] dates | Days covered by standard (SP) and near-real-time (NRT) data in a provisional season. |
+| `missing_days` | integer | Season days covered by neither feed. |
+| `nrt_detections` | integer | How many of the kept detections came from NRT data. |
+
+`results.txt` prints the same counts as tables, plus fires per 1,000 tonnes of national paddy production
+(FAOSTAT via Our World in Data) for years with published production. Counts are an index of detected fires, not tonnes burned.
+
 ## Purpose, data and safeguards
 
 **Why it exists.** Burning rice straw in the open is a known source of the autumn air-pollution episodes over Cairo and the Delta. A long, repeatable count of satellite fire detections lets anyone check whether burning is falling year by year. The study is aimed at UN Sustainable Development Goal targets 3.9 (deaths and illness from air pollution), 11.6 (air quality in cities), 13.3 (awareness of climate change) and 2.4 (sustainable farming practice).

@@ -61,6 +61,10 @@ labelled fields. Next step: label burned and unburned fields (field visits in th
 PlanetScope images through Planet's research programme) and fit the thresholds to those labels.
 About 1,500 processing units used.
 
+## Use of AI
+
+Much of this repository (code, designs and documentation) was produced with generative AI tools, including Anthropic's Claude, OpenAI Codex and Google Gemini, under the direction of the author. Check anything here before you rely on it. See [AI-USE.md](.github/AI-USE.md) and [how generative AI was used](https://oasisagritech.org/pricing/#ai).
+
 ## Licence and attribution
 
 Code: MIT (`LICENSE-CODE`). Tables and figures: CC BY 4.0 (`LICENSE-DATA`), which also lists the required
@@ -68,3 +72,6 @@ attributions for NASA FIRMS, Copernicus Sentinel-2, geoBoundaries and FAOSTAT. R
 included; `fetch.py` rebuilds them with your own free FIRMS map key.
 
 Study page: https://oasisagritech.org/studies/nile-delta-straw-fires/
+
+The [`LICENSES/`](LICENSES/) folder and [`REUSE.toml`](REUSE.toml) record which licence covers each file, in the machine-readable [REUSE](https://reuse.software/) format. Security problems: see [SECURITY.md](.github/SECURITY.md). Contributions: see [CONTRIBUTING.md](.github/CONTRIBUTING.md).
+

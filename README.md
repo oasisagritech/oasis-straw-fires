@@ -45,6 +45,12 @@ FAOSTAT via Our World in Data (https://ourworldindata.org/grapher/rice-productio
 - `analyse_full.py` applies the same filters as `analyse.py` to September to February and writes `results_full.json`. Season 2014 means September 2014 to February 2015.
 - Winter detections are not all rice straw. March to August is not counted. The map area cuts off the far edges of Beheira and Sharqia.
 
+## All twelve months, on a wider map (30 December 2026)
+
+[REPORT-wide.md](REPORT-wide.md) counts every month of each season (September to August) on a map box that takes in all of the six governorates. VIIRS detections averaged 4,305 a season in 2014 to 2017 and 2,154 in 2018 to 2025. September to November fell from 3,172 to 1,240; December to February went from 244 to 214; March to August, which also covers wheat and other residues, went from 890 to 700. So the autumn fall was not made up later in the year.
+
+Run `python fetch_wide.py` (needs `FIRMS_MAP_KEY`), then `python analyse_wide.py`. Results: `results_wide.json` and `results_wide.txt`.
+
 ## Sentinel-2 burned-field test (December 2026)
 
 `burnrule.py`, `burnmap.py`, `mapview.py`, `probe.py` test a per-pixel burn rule on Sentinel-2 L2A through the

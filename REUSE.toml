@@ -14,7 +14,7 @@ SPDX-License-Identifier = "MIT"
 
 # Tables, figures and text: CC BY 4.0 (attributions for source data are in LICENSE-DATA)
 [[annotations]]
-path = ["**/*.md", "**/*.csv", "**/*.png", "**/*.jpg", "**/*.svg", "**/*.json", "**/*.geojson", "results.txt", "CITATION.cff"]
+path = ["**/*.md", "**/*.csv", "**/*.png", "**/*.jpg", "**/*.svg", "**/*.json", "**/*.geojson", "results.txt", "results_wide.txt", "CITATION.cff"]
 precedence = "closest"
 SPDX-FileCopyrightText = "2026 Hicham Haddad (Oasis Agritech)"
 SPDX-License-Identifier = "CC-BY-4.0"

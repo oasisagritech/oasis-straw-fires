@@ -1,0 +1,836 @@
+{
+ "VIIRS_SNPP_SP": {
+  "2012": {
+   "by_gov": {
+    "Al Sharqia Governorate": 468,
+    "Beheira Governorate": 354,
+    "Dakahlia Governorate": 1244,
+    "Kafr el-Sheikh Governorate": 391,
+    "Damietta Governorate": 211,
+    "Gharbiyya Governorate": 235
+   },
+   "total": 2903,
+   "by_month": {
+    "09": 923,
+    "10": 1659,
+    "11": 121,
+    "01": 59,
+    "02": 83,
+    "12": 58
+   },
+   "night": 283
+  },
+  "2013": {
+   "by_gov": {
+    "Dakahlia Governorate": 2037,
+    "Al Sharqia Governorate": 803,
+    "Kafr el-Sheikh Governorate": 637,
+    "Beheira Governorate": 356,
+    "Damietta Governorate": 280,
+    "Gharbiyya Governorate": 447
+   },
+   "total": 4560,
+   "by_month": {
+    "09": 1369,
+    "10": 2884,
+    "11": 116,
+    "01": 44,
+    "02": 89,
+    "12": 58
+   },
+   "night": 337
+  },
+  "2014": {
+   "by_gov": {
+    "Beheira Governorate": 309,
+    "Al Sharqia Governorate": 803,
+    "Dakahlia Governorate": 1632,
+    "Kafr el-Sheikh Governorate": 592,
+    "Gharbiyya Governorate": 342,
+    "Damietta Governorate": 224
+   },
+   "total": 3902,
+   "by_month": {
+    "09": 1384,
+    "10": 2252,
+    "11": 80,
+    "01": 79,
+    "02": 67,
+    "12": 40
+   },
+   "night": 297
+  },
+  "2015": {
+   "by_gov": {
+    "Dakahlia Governorate": 1275,
+    "Kafr el-Sheikh Governorate": 489,
+    "Gharbiyya Governorate": 205,
+    "Beheira Governorate": 350,
+    "Al Sharqia Governorate": 556,
+    "Damietta Governorate": 218
+   },
+   "total": 3093,
+   "by_month": {
+    "09": 1125,
+    "10": 1579,
+    "11": 113,
+    "01": 70,
+    "02": 123,
+    "12": 83
+   },
+   "night": 422
+  },
+  "2016": {
+   "by_gov": {
+    "Al Sharqia Governorate": 857,
+    "Dakahlia Governorate": 1511,
+    "Gharbiyya Governorate": 366,
+    "Kafr el-Sheikh Governorate": 597,
+    "Damietta Governorate": 208,
+    "Beheira Governorate": 339
+   },
+   "total": 3878,
+   "by_month": {
+    "09": 1443,
+    "10": 2099,
+    "11": 100,
+    "01": 75,
+    "02": 108,
+    "12": 53
+   },
+   "night": 442
+  },
+  "2017": {
+   "by_gov": {
+    "Beheira Governorate": 203,
+    "Gharbiyya Governorate": 236,
+    "Damietta Governorate": 101,
+    "Kafr el-Sheikh Governorate": 676,
+    "Dakahlia Governorate": 993,
+    "Al Sharqia Governorate": 503
+   },
+   "total": 2712,
+   "by_month": {
+    "09": 1073,
+    "10": 1233,
+    "11": 152,
+    "01": 91,
+    "02": 101,
+    "12": 62
+   },
+   "night": 586
+  },
+  "2018": {
+   "by_gov": {
+    "Beheira Governorate": 179,
+    "Kafr el-Sheikh Governorate": 125,
+    "Dakahlia Governorate": 436,
+    "Gharbiyya Governorate": 45,
+    "Damietta Governorate": 67,
+    "Al Sharqia Governorate": 131
+   },
+   "total": 983,
+   "by_month": {
+    "09": 309,
+    "10": 208,
+    "11": 129,
+    "01": 125,
+    "02": 125,
+    "12": 87
+   },
+   "night": 542
+  },
+  "2019": {
+   "by_gov": {
+    "Gharbiyya Governorate": 79,
+    "Kafr el-Sheikh Governorate": 126,
+    "Al Sharqia Governorate": 206,
+    "Beheira Governorate": 229,
+    "Dakahlia Governorate": 229,
+    "Damietta Governorate": 45
+   },
+   "total": 914,
+   "by_month": {
+    "09": 215,
+    "10": 365,
+    "11": 138,
+    "01": 39,
+    "02": 79,
+    "12": 78
+   },
+   "night": 324
+  },
+  "2020": {
+   "by_gov": {
+    "Gharbiyya Governorate": 69,
+    "Al Sharqia Governorate": 312,
+    "Kafr el-Sheikh Governorate": 154,
+    "Beheira Governorate": 261,
+    "Dakahlia Governorate": 404,
+    "Damietta Governorate": 171
+   },
+   "total": 1371,
+   "by_month": {
+    "09": 333,
+    "10": 653,
+    "11": 93,
+    "01": 142,
+    "02": 89,
+    "12": 61
+   },
+   "night": 378
+  },
+  "2021": {
+   "by_gov": {
+    "Dakahlia Governorate": 394,
+    "Al Sharqia Governorate": 331,
+    "Kafr el-Sheikh Governorate": 167,
+    "Beheira Governorate": 150,
+    "Gharbiyya Governorate": 61,
+    "Damietta Governorate": 183
+   },
+   "total": 1286,
+   "by_month": {
+    "09": 482,
+    "10": 522,
+    "11": 110,
+    "01": 60,
+    "02": 76,
+    "12": 36
+   },
+   "night": 320
+  },
+  "2022": {
+   "by_gov": {
+    "Al Sharqia Governorate": 279,
+    "Gharbiyya Governorate": 99,
+    "Kafr el-Sheikh Governorate": 202,
+    "Dakahlia Governorate": 515,
+    "Beheira Governorate": 126,
+    "Damietta Governorate": 127
+   },
+   "total": 1348,
+   "by_month": {
+    "09": 359,
+    "10": 751,
+    "11": 116,
+    "01": 36,
+    "02": 41,
+    "12": 45
+   },
+   "night": 285
+  },
+  "2023": {
+   "by_gov": {
+    "Al Sharqia Governorate": 782,
+    "Dakahlia Governorate": 1069,
+    "Kafr el-Sheikh Governorate": 457,
+    "Damietta Governorate": 224,
+    "Beheira Governorate": 238,
+    "Gharbiyya Governorate": 144
+   },
+   "total": 2914,
+   "by_month": {
+    "09": 1164,
+    "10": 1451,
+    "11": 134,
+    "01": 64,
+    "02": 48,
+    "12": 53
+   },
+   "night": 378
+  },
+  "2024": {
+   "by_gov": {
+    "Beheira Governorate": 142,
+    "Al Sharqia Governorate": 399,
+    "Dakahlia Governorate": 601,
+    "Kafr el-Sheikh Governorate": 184,
+    "Damietta Governorate": 101,
+    "Gharbiyya Governorate": 82
+   },
+   "total": 1509,
+   "by_month": {
+    "09": 460,
+    "10": 818,
+    "11": 86,
+    "01": 53,
+    "02": 41,
+    "12": 51
+   },
+   "night": 317
+  },
+  "2025": {
+   "by_gov": {
+    "Al Sharqia Governorate": 175,
+    "Damietta Governorate": 38,
+    "Beheira Governorate": 95,
+    "Dakahlia Governorate": 176,
+    "Gharbiyya Governorate": 65,
+    "Kafr el-Sheikh Governorate": 84
+   },
+   "total": 633,
+   "by_month": {
+    "09": 165,
+    "10": 259,
+    "11": 39,
+    "01": 64,
+    "02": 53,
+    "12": 53
+   },
+   "night": 241
+  },
+  "2026": {
+   "by_gov": {
+    "Al Sharqia Governorate": 93,
+    "Kafr el-Sheikh Governorate": 43,
+    "Gharbiyya Governorate": 21,
+    "Beheira Governorate": 49,
+    "Dakahlia Governorate": 118,
+    "Damietta Governorate": 24
+   },
+   "total": 348,
+   "by_month": {
+    "09": 110,
+    "10": 231,
+    "11": 7
+   },
+   "night": 120,
+   "provisional": true,
+   "sp_days": [
+    "2026-09-01",
+    "2026-09-30"
+   ],
+   "nrt_days": [
+    "2026-10-01",
+    "2026-11-02"
+   ],
+   "missing_days": 28,
+   "nrt_detections": 238
+  }
+ },
+ "MODIS_SP": {
+  "2001": {
+   "by_gov": {
+    "Kafr el-Sheikh Governorate": 5,
+    "Gharbiyya Governorate": 3,
+    "Dakahlia Governorate": 11,
+    "Al Sharqia Governorate": 12,
+    "Damietta Governorate": 5,
+    "Beheira Governorate": 9
+   },
+   "total": 45,
+   "by_month": {
+    "09": 5,
+    "10": 27,
+    "11": 12,
+    "02": 1
+   },
+   "night": 5
+  },
+  "2002": {
+   "by_gov": {
+    "Dakahlia Governorate": 79,
+    "Beheira Governorate": 26,
+    "Kafr el-Sheikh Governorate": 5,
+    "Al Sharqia Governorate": 39,
+    "Damietta Governorate": 9,
+    "Gharbiyya Governorate": 12
+   },
+   "total": 170,
+   "by_month": {
+    "09": 63,
+    "10": 81,
+    "11": 12,
+    "01": 8,
+    "02": 4,
+    "12": 2
+   },
+   "night": 3
+  },
+  "2003": {
+   "by_gov": {
+    "Beheira Governorate": 29,
+    "Damietta Governorate": 20,
+    "Al Sharqia Governorate": 38,
+    "Dakahlia Governorate": 56,
+    "Kafr el-Sheikh Governorate": 7,
+    "Gharbiyya Governorate": 11
+   },
+   "total": 161,
+   "by_month": {
+    "09": 23,
+    "10": 116,
+    "11": 7,
+    "01": 5,
+    "02": 1,
+    "12": 9
+   },
+   "night": 1
+  },
+  "2004": {
+   "by_gov": {
+    "Beheira Governorate": 37,
+    "Kafr el-Sheikh Governorate": 19,
+    "Dakahlia Governorate": 109,
+    "Damietta Governorate": 26,
+    "Al Sharqia Governorate": 49,
+    "Gharbiyya Governorate": 33
+   },
+   "total": 273,
+   "by_month": {
+    "09": 46,
+    "10": 182,
+    "11": 26,
+    "01": 5,
+    "02": 6,
+    "12": 8
+   },
+   "night": 18
+  },
+  "2005": {
+   "by_gov": {
+    "Beheira Governorate": 52,
+    "Kafr el-Sheikh Governorate": 40,
+    "Dakahlia Governorate": 145,
+    "Damietta Governorate": 54,
+    "Al Sharqia Governorate": 60,
+    "Gharbiyya Governorate": 39
+   },
+   "total": 390,
+   "by_month": {
+    "09": 107,
+    "10": 246,
+    "11": 15,
+    "01": 8,
+    "02": 7,
+    "12": 7
+   },
+   "night": 12
+  },
+  "2006": {
+   "by_gov": {
+    "Dakahlia Governorate": 250,
+    "Kafr el-Sheikh Governorate": 76,
+    "Damietta Governorate": 65,
+    "Al Sharqia Governorate": 86,
+    "Beheira Governorate": 61,
+    "Gharbiyya Governorate": 42
+   },
+   "total": 580,
+   "by_month": {
+    "09": 155,
+    "10": 378,
+    "11": 37,
+    "01": 3,
+    "02": 2,
+    "12": 5
+   },
+   "night": 2
+  },
+  "2007": {
+   "by_gov": {
+    "Beheira Governorate": 71,
+    "Kafr el-Sheikh Governorate": 34,
+    "Damietta Governorate": 49,
+    "Dakahlia Governorate": 215,
+    "Al Sharqia Governorate": 72,
+    "Gharbiyya Governorate": 44
+   },
+   "total": 485,
+   "by_month": {
+    "09": 115,
+    "10": 328,
+    "11": 17,
+    "01": 6,
+    "02": 9,
+    "12": 10
+   },
+   "night": 3
+  },
+  "2008": {
+   "by_gov": {
+    "Al Sharqia Governorate": 57,
+    "Dakahlia Governorate": 190,
+    "Kafr el-Sheikh Governorate": 53,
+    "Damietta Governorate": 30,
+    "Gharbiyya Governorate": 36,
+    "Beheira Governorate": 60
+   },
+   "total": 426,
+   "by_month": {
+    "09": 158,
+    "10": 202,
+    "11": 28,
+    "01": 22,
+    "02": 7,
+    "12": 9
+   },
+   "night": 4
+  },
+  "2009": {
+   "by_gov": {
+    "Kafr el-Sheikh Governorate": 73,
+    "Dakahlia Governorate": 212,
+    "Beheira Governorate": 57,
+    "Gharbiyya Governorate": 32,
+    "Al Sharqia Governorate": 54,
+    "Damietta Governorate": 41
+   },
+   "total": 469,
+   "by_month": {
+    "09": 137,
+    "10": 271,
+    "11": 25,
+    "01": 14,
+    "02": 12,
+    "12": 10
+   },
+   "night": 4
+  },
+  "2010": {
+   "by_gov": {
+    "Damietta Governorate": 42,
+    "Dakahlia Governorate": 238,
+    "Al Sharqia Governorate": 54,
+    "Kafr el-Sheikh Governorate": 62,
+    "Beheira Governorate": 55,
+    "Gharbiyya Governorate": 51
+   },
+   "total": 502,
+   "by_month": {
+    "09": 167,
+    "10": 282,
+    "11": 22,
+    "01": 15,
+    "02": 10,
+    "12": 6
+   },
+   "night": 10
+  },
+  "2011": {
+   "by_gov": {
+    "Al Sharqia Governorate": 63,
+    "Kafr el-Sheikh Governorate": 58,
+    "Dakahlia Governorate": 177,
+    "Damietta Governorate": 24,
+    "Beheira Governorate": 41,
+    "Gharbiyya Governorate": 24
+   },
+   "total": 387,
+   "by_month": {
+    "09": 102,
+    "10": 250,
+    "11": 12,
+    "01": 6,
+    "02": 5,
+    "12": 12
+   },
+   "night": 5
+  },
+  "2012": {
+   "by_gov": {
+    "Al Sharqia Governorate": 32,
+    "Dakahlia Governorate": 163,
+    "Kafr el-Sheikh Governorate": 41,
+    "Beheira Governorate": 36,
+    "Damietta Governorate": 26,
+    "Gharbiyya Governorate": 26
+   },
+   "total": 324,
+   "by_month": {
+    "09": 103,
+    "10": 197,
+    "11": 8,
+    "01": 2,
+    "02": 5,
+    "12": 9
+   },
+   "night": 7
+  },
+  "2013": {
+   "by_gov": {
+    "Beheira Governorate": 52,
+    "Kafr el-Sheikh Governorate": 91,
+    "Dakahlia Governorate": 317,
+    "Al Sharqia Governorate": 87,
+    "Gharbiyya Governorate": 88,
+    "Damietta Governorate": 30
+   },
+   "total": 665,
+   "by_month": {
+    "09": 164,
+    "10": 478,
+    "11": 9,
+    "01": 4,
+    "02": 4,
+    "12": 6
+   },
+   "night": 2
+  },
+  "2014": {
+   "by_gov": {
+    "Kafr el-Sheikh Governorate": 76,
+    "Gharbiyya Governorate": 67,
+    "Beheira Governorate": 48,
+    "Dakahlia Governorate": 232,
+    "Al Sharqia Governorate": 81,
+    "Damietta Governorate": 29
+   },
+   "total": 533,
+   "by_month": {
+    "09": 128,
+    "10": 377,
+    "11": 10,
+    "01": 10,
+    "02": 6,
+    "12": 2
+   },
+   "night": 1
+  },
+  "2015": {
+   "by_gov": {
+    "Kafr el-Sheikh Governorate": 58,
+    "Damietta Governorate": 15,
+    "Al Sharqia Governorate": 51,
+    "Dakahlia Governorate": 178,
+    "Beheira Governorate": 30,
+    "Gharbiyya Governorate": 23
+   },
+   "total": 355,
+   "by_month": {
+    "09": 130,
+    "10": 203,
+    "11": 6,
+    "01": 7,
+    "02": 5,
+    "12": 4
+   },
+   "night": 8
+  },
+  "2016": {
+   "by_gov": {
+    "Kafr el-Sheikh Governorate": 63,
+    "Dakahlia Governorate": 252,
+    "Al Sharqia Governorate": 74,
+    "Beheira Governorate": 47,
+    "Gharbiyya Governorate": 56,
+    "Damietta Governorate": 21
+   },
+   "total": 513,
+   "by_month": {
+    "09": 155,
+    "10": 312,
+    "11": 16,
+    "01": 10,
+    "02": 15,
+    "12": 5
+   },
+   "night": 13
+  },
+  "2017": {
+   "by_gov": {
+    "Kafr el-Sheikh Governorate": 52,
+    "Dakahlia Governorate": 129,
+    "Damietta Governorate": 10,
+    "Beheira Governorate": 33,
+    "Al Sharqia Governorate": 52,
+    "Gharbiyya Governorate": 24
+   },
+   "total": 300,
+   "by_month": {
+    "09": 108,
+    "10": 172,
+    "11": 12,
+    "01": 3,
+    "02": 1,
+    "12": 4
+   },
+   "night": 6
+  },
+  "2018": {
+   "by_gov": {
+    "Beheira Governorate": 27,
+    "Kafr el-Sheikh Governorate": 11,
+    "Gharbiyya Governorate": 2,
+    "Al Sharqia Governorate": 9,
+    "Dakahlia Governorate": 6,
+    "Damietta Governorate": 1
+   },
+   "total": 56,
+   "by_month": {
+    "09": 12,
+    "10": 21,
+    "11": 7,
+    "01": 7,
+    "02": 7,
+    "12": 2
+   },
+   "night": 3
+  },
+  "2019": {
+   "by_gov": {
+    "Al Sharqia Governorate": 17,
+    "Beheira Governorate": 27,
+    "Gharbiyya Governorate": 7,
+    "Kafr el-Sheikh Governorate": 11,
+    "Dakahlia Governorate": 21,
+    "Damietta Governorate": 4
+   },
+   "total": 87,
+   "by_month": {
+    "09": 23,
+    "10": 34,
+    "11": 20,
+    "01": 2,
+    "02": 5,
+    "12": 3
+   },
+   "night": 5
+  },
+  "2020": {
+   "by_gov": {
+    "Kafr el-Sheikh Governorate": 19,
+    "Dakahlia Governorate": 42,
+    "Beheira Governorate": 57,
+    "Gharbiyya Governorate": 2,
+    "Damietta Governorate": 5,
+    "Al Sharqia Governorate": 65
+   },
+   "total": 190,
+   "by_month": {
+    "09": 29,
+    "10": 99,
+    "11": 14,
+    "01": 21,
+    "02": 9,
+    "12": 18
+   },
+   "night": 44
+  },
+  "2021": {
+   "by_gov": {
+    "Beheira Governorate": 50,
+    "Dakahlia Governorate": 26,
+    "Al Sharqia Governorate": 37,
+    "Kafr el-Sheikh Governorate": 14,
+    "Damietta Governorate": 3,
+    "Gharbiyya Governorate": 9
+   },
+   "total": 139,
+   "by_month": {
+    "09": 52,
+    "10": 62,
+    "11": 14,
+    "01": 1,
+    "02": 6,
+    "12": 4
+   },
+   "night": 31
+  },
+  "2022": {
+   "by_gov": {
+    "Dakahlia Governorate": 56,
+    "Beheira Governorate": 25,
+    "Gharbiyya Governorate": 5,
+    "Damietta Governorate": 7,
+    "Al Sharqia Governorate": 31,
+    "Kafr el-Sheikh Governorate": 19
+   },
+   "total": 143,
+   "by_month": {
+    "09": 39,
+    "10": 73,
+    "11": 20,
+    "01": 5,
+    "02": 2,
+    "12": 4
+   },
+   "night": 12
+  },
+  "2023": {
+   "by_gov": {
+    "Gharbiyya Governorate": 18,
+    "Al Sharqia Governorate": 85,
+    "Dakahlia Governorate": 127,
+    "Kafr el-Sheikh Governorate": 52,
+    "Damietta Governorate": 24,
+    "Beheira Governorate": 34
+   },
+   "total": 340,
+   "by_month": {
+    "09": 121,
+    "10": 195,
+    "11": 12,
+    "01": 9,
+    "12": 3
+   },
+   "night": 6
+  },
+  "2024": {
+   "by_gov": {
+    "Al Sharqia Governorate": 43,
+    "Dakahlia Governorate": 56,
+    "Gharbiyya Governorate": 7,
+    "Kafr el-Sheikh Governorate": 12,
+    "Beheira Governorate": 20,
+    "Damietta Governorate": 4
+   },
+   "total": 142,
+   "by_month": {
+    "09": 49,
+    "10": 74,
+    "11": 10,
+    "01": 1,
+    "02": 4,
+    "12": 4
+   },
+   "night": 8
+  },
+  "2025": {
+   "by_gov": {
+    "Kafr el-Sheikh Governorate": 3,
+    "Al Sharqia Governorate": 25,
+    "Dakahlia Governorate": 7,
+    "Beheira Governorate": 8
+   },
+   "total": 43,
+   "by_month": {
+    "09": 7,
+    "10": 26,
+    "11": 4,
+    "01": 3,
+    "12": 3
+   },
+   "night": 11
+  },
+  "2026": {
+   "by_gov": {
+    "Beheira Governorate": 8,
+    "Al Sharqia Governorate": 14,
+    "Kafr el-Sheikh Governorate": 6,
+    "Gharbiyya Governorate": 8,
+    "Dakahlia Governorate": 10,
+    "Damietta Governorate": 3
+   },
+   "total": 49,
+   "by_month": {
+    "09": 15,
+    "10": 29,
+    "11": 5
+   },
+   "night": 9,
+   "provisional": true,
+   "sp_days": [
+    "2026-09-01",
+    "2026-10-31"
+   ],
+   "nrt_days": [
+    "2026-11-01",
+    "2026-11-30"
+   ],
+   "missing_days": 0,
+   "nrt_detections": 5
+  }
+ }
+}

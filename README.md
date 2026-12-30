@@ -39,6 +39,12 @@ crop residues and some non-agricultural fires. Converting to tonnes needs field-
 Data: NASA FIRMS (https://firms.modaps.eosdis.nasa.gov), geoBoundaries (https://www.geoboundaries.org),
 FAOSTAT via Our World in Data (https://ourworldindata.org/grapher/rice-production).
 
+## December to February
+
+- `fetch_winter.py` downloads December to February for each season (the key comes from the `FIRMS_MAP_KEY` environment variable).
+- `analyse_full.py` applies the same filters as `analyse.py` to September to February and writes `results_full.json`. Season 2014 means September 2014 to February 2015.
+- Winter detections are not all rice straw. March to August is not counted. The map area cuts off the far edges of Beheira and Sharqia.
+
 ## Sentinel-2 burned-field test (December 2026)
 
 `burnrule.py`, `burnmap.py`, `mapview.py`, `probe.py` test a per-pixel burn rule on Sentinel-2 L2A through the
